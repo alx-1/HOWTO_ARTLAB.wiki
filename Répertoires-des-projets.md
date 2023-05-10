@@ -2,4 +2,4 @@
 
 [Bio Data Sonification](https://github.com/jeremiade1/howto_biodataSonification1)
 
-[Potpourri1](https://github.com/Potpourri1/vetementsbiodegradables)
+[Potpourri1](https://github.com/Potpourri1/vetements-biodegradables)
